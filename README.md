@@ -2,32 +2,42 @@
 
 [![An imagined pixel-art study with a walnut desk, books, watchmaking, film equipment and a brass lamp](assets/study.png)](https://agrawalkushal.com/)
 
-I like solving difficult problems. Sometimes that means understanding a business well enough to challenge its financial assumptions. Sometimes it means sitting down with a codebase and building the thing myself.
+I'm a forward-deployed engineer at Xeno. I work on data platforms, integrations and the systems that connect business requirements to production code. I enjoy untangling difficult problems, designing reusable systems and building products from scratch.
 
-I'm a forward-deployed engineer at Xeno, working where customer requirements and technical systems meet. I've also worked with founders on financial models, pricing, strategy and fundraising. I'm particularly interested in investment research, advisory and the decisions behind how companies grow.
+I started making games in school with Unity and C#. These days I build tools for personal finance, knowledge management and productivity. My curiosity also takes me into investment research, financial modelling and business strategy.
 
-**[Explore my work](https://agrawalkushal.com/work/) · [Résumé](https://agrawalkushal.com/resume/) · [The personal side](https://agrawalkushal.com/personal/) · [LinkedIn](https://www.linkedin.com/in/agrkushal/)**
+**[Portfolio](https://agrawalkushal.com/) · [Engineering](https://agrawalkushal.com/work/engineering/) · [Résumé](https://agrawalkushal.com/resume/) · [LinkedIn](https://www.linkedin.com/in/agrkushal/)**
+
+## What I work on
+
+- **Data integration and platform engineering.** Configurable payload mapping, external identity resolution, reverse ETL and migrations.
+- **Product and full-stack engineering.** Local-first and self-hosted applications, APIs, data modelling and the decisions that shape useful software.
+- **Independent experiments.** Games, developer tooling, open-source discovery and personal systems for learning and everyday life.
+
+I work with TypeScript and JavaScript, Node.js, SQL, React and Flutter. My public projects also contain Dart, Rust and Kotlin. I care about the architecture of a system, its interface, and how readily it can evolve.
+
+[More about my engineering work](https://agrawalkushal.com/work/engineering/)
 
 ## At the desk
 
-[![Public GitHub activity and the languages used in my four selected independent projects](assets/desk.svg)](https://github.com/Kushalrock?tab=repositories)
+[![Latest commit and the languages used in my four selected independent projects](assets/desk.svg)](https://github.com/Kushalrock?tab=repositories)
 
-I started building games in school. My first attempts at video editing were trailers for those games. These days, much of my independent work comes from a similar impulse: when I can't find a tool I enjoy using, I try to make it.
+[![A year of GitHub contributions, daily heatmap, weekly activity and streak](assets/activity.svg)](https://github.com/Kushalrock#js-contribution-activity-description)
 
-| Project | Why I built it |
-| :--- | :--- |
-| [Tabula](https://github.com/Kushalrock/tabula) | A personal money ledger that takes financial obligations seriously. [The story](https://agrawalkushal.com/projects/tabula/) |
-| [Hours](https://github.com/Kushalrock/hours) | A calmer place for tasks, calendars, habits and the time I've actually promised. [The story](https://agrawalkushal.com/projects/hours/) |
-| [Againpage](https://github.com/Kushalrock/Againpage) | A private newspaper assembled from your own notes, connecting ideas you might otherwise forget. [The story](https://agrawalkushal.com/projects/againpage/) |
-| [Revisit](https://github.com/Kushalrock/Revisit) | Offline-first revision and study packs for the web and Android. [The story](https://agrawalkushal.com/projects/revisit/) |
+## Selected projects
 
-[More projects, including my early games and experiments](https://agrawalkushal.com/projects/)
+<p>
+  <a href="https://github.com/Kushalrock/tabula"><img src="assets/project-tabula.svg" alt="Tabula — self-hosted personal ledger, Dart" width="390"></a>
+  <a href="https://github.com/Kushalrock/hours"><img src="assets/project-hours.svg" alt="Hours — tasks, calendar and habits, TypeScript" width="390"></a>
+  <a href="https://github.com/Kushalrock/Againpage"><img src="assets/project-againpage.svg" alt="Againpage — reconnects ideas across personal Markdown notes, TypeScript" width="390"></a>
+  <a href="https://github.com/Kushalrock/Revisit"><img src="assets/project-revisit.svg" alt="Revisit — offline-first study packs for web and Android, TypeScript" width="390"></a>
+</p>
 
-## Work beyond the codebase
+I also built [RepoSignal](https://github.com/Reposignal/reposignal-frontend), an issue-first way to discover open-source projects, and [EnvSimple CLI](https://github.com/Kushalrock/envsimplecli), a tool for versioning and sharing environment configurations. [Browse my project write-ups, early games and experiments](https://agrawalkushal.com/projects/).
 
-I chose forward-deployed engineering because I wanted to understand the commercial problem and have the technical ability to act on it. At Xeno, I've built reusable data integration and export systems, supported migrations and helped translate customer requirements into working solutions.
+## Beyond the codebase
 
-My other experience has been in business and financial advisory. I enjoy following a question from a conversation with a founder into a model, a market study or a product decision.
+I chose forward-deployed engineering because I wanted to understand the commercial problem and have the technical ability to act on it. I've also worked with founders on financial models, pricing, fundraising and strategy. I enjoy following a question from a founder's conversation into a model, market study or product decision.
 
 - [One classroom, two businesses](https://agrawalkushal.com/work/franchise-models/) — comparing franchise economics and the allocation of risk.
 - [Before buying the plant](https://agrawalkushal.com/work/capital-allocation/) — thinking through capital allocation in an industrial business.
