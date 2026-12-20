@@ -26,7 +26,7 @@ I work with TypeScript and JavaScript, Node.js, SQL, React and Flutter. My publi
 
 ## Selected projects
 
-<p>
+<p align="center">
   <a href="https://github.com/Kushalrock/tabula"><img src="assets/project-tabula.svg" alt="Tabula — self-hosted personal ledger, Dart" width="390"></a>
   <a href="https://github.com/Kushalrock/hours"><img src="assets/project-hours.svg" alt="Hours — tasks, calendar and habits, TypeScript" width="390"></a>
   <a href="https://github.com/Kushalrock/Againpage"><img src="assets/project-againpage.svg" alt="Againpage — reconnects ideas across personal Markdown notes, TypeScript" width="390"></a>
