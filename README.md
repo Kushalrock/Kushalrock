@@ -1,45 +1,48 @@
-# 👋 Hello World, I'm Kushal Agrawal!
+# Kushal Agrawal
 
-Welcome to my coding universe! 🚀 I'm passionate about building scalable and innovative solutions, with expertise in MERN stack, AI, and more. Join me on this coding journey, and let's create some amazing things together!
+[![An imagined pixel-art study with a walnut desk, books, watchmaking, film equipment and a brass lamp](assets/study.png)](https://agrawalkushal.com/)
 
-## 🚀 Technologies & Tools
+I like solving difficult problems. Sometimes that means understanding a business well enough to challenge its financial assumptions. Sometimes it means sitting down with a codebase and building the thing myself.
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Cassandra](https://img.shields.io/badge/-Cassandra-1287B1?style=flat&logo=apache-cassandra&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-003366?style=flat&logo=postgresql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![Hadoop](https://img.shields.io/badge/-Hadoop-FF8C00?style=flat&logo=apache-hadoop&logoColor=white)
+I'm a forward-deployed engineer at Xeno, working where customer requirements and technical systems meet. I've also worked with founders on financial models, pricing, strategy and fundraising. I'm particularly interested in investment research, advisory and the decisions behind how companies grow.
 
+**[Explore my work](https://agrawalkushal.com/work/) · [Résumé](https://agrawalkushal.com/resume/) · [The personal side](https://agrawalkushal.com/personal/) · [LinkedIn](https://www.linkedin.com/in/agrkushal/)**
 
-## 💡 About Me
+## At the desk
 
-- 💻 Full-Stack Developer
-- 🤖 AI & Machine Learning Enthusiast
-- 🚀 Flutter Stack Leader
-- ☁️ AWS Certified
-- 📊 Data Engineer
-- 🏆 Hackathon Winner
+[![Public GitHub activity and the languages used in my four selected independent projects, updated automatically](assets/desk.svg)](https://github.com/Kushalrock?tab=repositories)
 
-## 📊 GitHub Stats
+I started building games in school. My first attempts at video editing were trailers for those games. These days, much of my independent work comes from a similar impulse: when I can't find a tool I enjoy using, I try to make it.
 
-[![Kushal's GitHub stats](https://github-stats-extended.vercel.app/api?username=Kushalrock&show_icons=true&theme=radical)]
+| Project | Why I built it |
+| :--- | :--- |
+| [Tabula](https://github.com/Kushalrock/tabula) | A personal money ledger that takes financial obligations seriously. [The story](https://agrawalkushal.com/projects/tabula/) |
+| [Hours](https://github.com/Kushalrock/hours) | A calmer place for tasks, calendars, habits and the time I've actually promised. [The story](https://agrawalkushal.com/projects/hours/) |
+| [Againpage](https://github.com/Kushalrock/Againpage) | A private newspaper assembled from your own notes, connecting ideas you might otherwise forget. [The story](https://agrawalkushal.com/projects/againpage/) |
+| [Revisit](https://github.com/Kushalrock/Revisit) | Offline-first revision and study packs for the web and Android. [The story](https://agrawalkushal.com/projects/revisit/) |
 
-## 🏆 Achievements
+[More projects, including my early games and experiments](https://agrawalkushal.com/projects/)
 
-- 🥇 Winner of Several Hackathons
-- 📜 Google Project Manager Certification
-- 📚 Business Strategy Specialization at Darden School of Business
+## Work beyond the codebase
 
-## 📫 Let's Connect
+I chose forward-deployed engineering because I wanted to understand the commercial problem and have the technical ability to act on it. At Xeno, I've built reusable data integration and export systems, supported migrations and helped translate customer requirements into working solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kushal_Agrawal-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/agrkushal/)
-[![Medium Badge](https://img.shields.io/badge/Medium-000?logo=medium&logoColor=fff&style=flat-square)](https://medium.com/@agrawalskushal)
+My other experience has been in business and financial advisory. I enjoy following a question from a conversation with a founder into a model, a market study or a product decision.
 
+- [One classroom, two businesses](https://agrawalkushal.com/work/franchise-models/) — comparing franchise economics and the allocation of risk.
+- [Before buying the plant](https://agrawalkushal.com/work/capital-allocation/) — thinking through capital allocation in an industrial business.
+- [Story, strategy and scale](https://agrawalkushal.com/work/story-strategy-scale/) — how a consumer brand's story can guide its commercial decisions.
 
-Let's build something awesome together! 🚀
+## Away from the desk
+
+Give me a subject to look up and I'll quite happily disappear down its history, culture and craftsmanship. A search for the origins of the Swatch Group once turned into an evening of Swiss watchmaking history that ended at three in the morning. I started on the other countries the next day.
+
+I read widely, cook, play guitar and train regularly. I'm especially drawn to cinematography, old European architecture, mechanical watches, thoughtful design and the way people build businesses. Photography is one of the ways I explore composition and light. Sailing and learning to fly are on a rather long list of things I'd like to make time for.
+
+- [On acquiring a taste](https://agrawalkushal.com/writing/swatch-and-watchmaking/)
+- [My books and film collection](https://agrawalkushal.com/library/) — occasionally updated, when I sit down to do it.
+- [Why the knot?](https://agrawalkushal.com/personal/why-a-knot/) — a little about how I connect the things I learn.
+
+I hope to build something that outlasts me. In the meantime, I'm always interested in a good conversation, particularly about how businesses work, where capital should go, what makes a thing well made, and whatever rabbit hole you're currently in.
+
+[agrawalkushal.com](https://agrawalkushal.com/) · [Email](mailto:agrawalskushal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/agrkushal/)
