@@ -10,7 +10,7 @@ I'm a forward-deployed engineer at Xeno, working where customer requirements and
 
 ## At the desk
 
-[![Public GitHub activity and the languages used in my four selected independent projects, updated automatically](assets/desk.svg)](https://github.com/Kushalrock?tab=repositories)
+[![Public GitHub activity and the languages used in my four selected independent projects](assets/desk.svg)](https://github.com/Kushalrock?tab=repositories)
 
 I started building games in school. My first attempts at video editing were trailers for those games. These days, much of my independent work comes from a similar impulse: when I can't find a tool I enjoy using, I try to make it.
 
